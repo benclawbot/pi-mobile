@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/pi-mobile-banner.svg" alt="Pi-Mobile" width="100%" />
+</p>
+
 # Pi-Mobile
 
 Mobile-first PWA wrapper for [howcode](https://github.com/benclawbot/howcode) with Tailscale support.
