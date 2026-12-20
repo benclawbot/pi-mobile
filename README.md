@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pi-mobile-banner.svg" alt="Pi-Mobile" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="Pi-Mobile" width="100%" />
 </p>
 
 # Pi-Mobile
