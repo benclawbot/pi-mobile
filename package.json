@@ -12,9 +12,9 @@
     "preview": "npx serve dist -l 5173 -s"
   },
   "devDependencies": {
-    "tsx": "^4.19.4",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vite": "^8.0.10",
+    "vite": "^8.4.4",
     "vite-plugin-pwa": "^0.21.1"
   }
 }
